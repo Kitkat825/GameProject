@@ -1,0 +1,25 @@
+/* index.css */
+
+body {
+  margin: 0;
+  font-family: Poppins;
+  font-size: large;
+  background-color: lightgrey;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  background-color: grey;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #007bff;
+}
